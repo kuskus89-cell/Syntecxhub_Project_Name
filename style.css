@@ -1,0 +1,277 @@
+*{
+    margin:0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color:white;
+}
+
+nav{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 10%;
+}
+nav h1{
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+nav a{
+    text-decoration: none;
+    color: white;
+    transition: 3s;
+}
+nav a:hover{
+    color: hsl(216, 92%, 47%);
+}
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+.nav-btn{
+    padding: 12px 20px;
+    border:none;
+    background:#ef0404;
+    border-radius:20px;
+    cursor:pointer;
+}
+.nav-btn:hover{
+    transform: scale(1.08);
+    box-shadow: 0 10px 20px rgba(134, 13, 120, 0.5);
+}
+
+/* Hero Section */
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 10%;
+    gap: 60px;
+}
+.hero-text{
+    max-width: 500px;
+    flex: 1;
+}
+.hero-text h2{
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+.hero-text p{
+   opacity: .8;
+   margin-bottom: 30px;
+}
+.hero-buttons button{
+    padding: 12px 28px;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor:pointer;
+    
+}
+
+.primary{
+background:#ff4d4d;
+}
+
+.secondary{
+background:transparent;
+border:2px solid rgb(12, 12, 12);
+color:white;
+}
+
+/* Hero image */
+.hero img{
+    width: 320px;
+    height: auto;
+    flex:1;
+    border-radius: 15px;
+    transition: transform 0.4 ease-in-out;
+}
+
+.hero-img:hover{
+transform:translateY(-10px);
+}
+
+/* PRODUCTS */
+
+.products{
+padding:80px 10%;
+text-align:center;
+}
+
+.products h2{
+margin-bottom:40px;
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.product{
+background:rgba(255,255,255,0.08);
+padding:25px;
+border-radius:15px;
+transition:.3s;
+}
+
+.product img{
+width:100%;
+border-radius: 10px;
+}
+
+.product:hover{
+transform:translateY(-8px);
+}
+
+.product button{
+margin-top:10px;
+padding:10px 20px;
+border:none;
+background:#00d9ff;
+border-radius:20px;
+cursor:pointer;
+
+}
+
+/* Features Section */
+.features{
+    padding: 80px 10%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+.feature{
+    background: sienna;
+    padding: 35px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    transition: 0.4s;
+}
+.feature:hover{
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.15)
+}
+.feature h3{
+    margin-bottom: 10px;
+}
+
+/* CTA */
+.cta{
+    padding: 80px 10%;
+    text-align: center;
+}
+.cta button{
+    margin-top: 20px;
+    padding: 14px 35px;
+    border: none;
+    border-radius: 30px;
+    background: #ff4d4d;
+    cursor:pointer;
+}
+.cta button:hover{
+    transform: scale(1.08);
+    box-shadow: 0 10px 20px rgba(134, 13, 120, 0.5);
+}
+
+/* FOOTER */
+.footer {
+  background-color: #111;
+  color: #ccc;
+  padding: 50px 20px 0;
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer-section h3 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+  text-decoration: none;
+  color: #ccc;
+  transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+  color: #00c853;
+}
+
+.subscribe-form {
+  display: flex;
+  margin-top: 10px;
+}
+
+.subscribe-form input {
+  padding: 10px;
+  border: none;
+  outline: none;
+  flex: 1;
+}
+
+.subscribe-form button {
+  padding: 10px 15px;
+  border: none;
+  background-color: orange;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.subscribe-form button:hover {
+  background-color: orange;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 15px 0;
+  border-top: 1px solid #333;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+.social-icons {
+  margin-top: 15px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 15px;
+  font-size: 18px;
+  color: #ccc;
+  transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #00c853;
+  transform: scale(1.2);
+}
